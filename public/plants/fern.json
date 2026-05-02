@@ -1,0 +1,19 @@
+{
+  "id": "fern",
+  "name": "Symmetrical Fern",
+  "growthRate": 1.2,
+  "gravityResistance": 0.6,
+  "lightAffinity": 0.05,
+  "axiom": "F",
+  "rules": {
+    "F": "F[+F^F][-F&F]F"
+  },
+  "turnAngleDegrees": 35,
+  "randomnessDegrees": 2,
+  "lengthRandomness": 0.05,
+  "minRadius": 0.05,
+  "radiusDecay": 0.7,
+  "segmentLength": 1.0,
+  "segmentRadius": 0.2,
+  "colorHex": "#228b22"
+}

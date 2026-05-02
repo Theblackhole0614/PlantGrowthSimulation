@@ -1,0 +1,19 @@
+{
+  "id": "alien_vine",
+  "name": "Neon Alien Vine",
+  "growthRate": 2.5,
+  "gravityResistance": 0.05,
+  "lightAffinity": 0.25,
+  "axiom": "F",
+  "rules": {
+    "F": "F[+F^F]F[-F&F]F[\\F]F"
+  },
+  "turnAngleDegrees": 15,
+  "randomnessDegrees": 5,
+  "lengthRandomness": 0.4,
+  "minRadius": 0.02,
+  "radiusDecay": 0.90,
+  "segmentLength": 2.5,
+  "segmentRadius": 0.20,
+  "colorHex": "#b026ff"
+}

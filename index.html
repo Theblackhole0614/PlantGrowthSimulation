@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Flora & Forces | 3D Terrarium</title>
+    <link rel="stylesheet" href="/src/style.css"/>
+</head>
+<body>
+<div id="simulation-container"></div>
+
+<main id="ui-layer" class="game-ui">
+    <section class="ui-panel">
+        <div class="control-group">
+            <label for="plantSelect">Organism Seed</label>
+            <select id="plantSelect" class="game-select"></select>
+        </div>
+        <button id="resetBtn" class="game-btn primary">♻ Regenerate</button>
+    </section>
+
+    <section class="ui-panel">
+        <h3>Environment Physics</h3>
+        <div class="control-group">
+            <label for="speedSlider">Time Speed (<span id="speedVal">1.0</span>x)</label>
+            <input type="range" id="speedSlider" min="0" max="5" step="0.1" value="1">
+        </div>
+        <div class="control-group">
+            <label for="gravitySlider">Gravity Force (<span id="gravityVal">1.0</span>G)</label>
+            <input type="range" id="gravitySlider" min="0" max="10" step="0.1" value="1">
+        </div>
+    </section>
+
+    <section class="ui-panel">
+        <h3>Solar Controls</h3>
+        <div class="control-group">
+            <label for="azimuthSlider">Orbit / Azimuth (<span id="azimuthVal">45</span>°)</label>
+            <input type="range" id="azimuthSlider" min="0" max="360" step="1" value="45">
+        </div>
+        <div class="control-group">
+            <label for="elevationSlider">Elevation (<span id="elevationVal">45</span>°)</label>
+            <input type="range" id="elevationSlider" min="5" max="90" step="1" value="45">
+        </div>
+        <div class="control-group">
+            <label for="intensitySlider">Sun Intensity (<span id="intensityVal">2.0</span>)</label>
+            <input type="range" id="intensitySlider" min="0" max="5" step="0.1" value="2.0">
+        </div>
+    </section>
+</main>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "id": "oak",
+  "name": "The Great Oak",
+  "growthRate": 0.5,
+  "gravityResistance": 0.95,
+  "lightAffinity": 0.02,
+  "axiom": "F",
+  "rules": {
+    "F": "FF+[+F-F^F]-[-F&F/F]"
+  },
+  "turnAngleDegrees": 25,
+  "randomnessDegrees": 10,
+  "lengthRandomness": 0.15,
+  "minRadius": 0.1,
+  "radiusDecay": 0.8,
+  "segmentLength": 1.5,
+  "segmentRadius": 0.4,
+  "colorHex": "#3d2817"
+}
