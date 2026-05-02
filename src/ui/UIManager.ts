@@ -42,6 +42,9 @@ export class UIManager {
         });
     }
 
+    /**
+     * Centralise le binding des events.
+     */
     private bindEvents(): void {
         document.getElementById('plantSelect')?.addEventListener('change', (e) => {
             this.state.plantType = (e.target as HTMLSelectElement).value;
@@ -72,6 +75,9 @@ export class UIManager {
         });
     }
 
+    /**
+     * Version specifique du bind pour les nested objects de l'etat du Soleil.
+     */
     private bindSunSlider(id: string, sunKey: keyof SimulationState['sun']): void {
         const slider = document.getElementById(id) as HTMLInputElement;
         if (!slider) return;
@@ -84,6 +90,9 @@ export class UIManager {
         });
     }
 
+    /**
+     * Met a jour les labels textuels a coté des curseurs dans le HTML.
+     */
     private updateDisplays(): void {
         const setVal = (id: string, val: number) => {
             const el = document.getElementById(id);
